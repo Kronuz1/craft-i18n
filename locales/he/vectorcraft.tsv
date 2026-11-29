@@ -826,7 +826,7 @@ swatch	Coffee	קפה
 	Compound Path	נתיב מורכב
 @msg	compound paths can only contain paths	נתיבים מורכבים יכולים להכיל נתיבים בלבד
 	Compress (RLE)	דחיסה (RLE)
-	Compress text and line art	דחוס טקסט וגרפיקת קווים
+	Compress text and line art	דחיסת טקסט וגרפיקת קווים
 @msg	compressed (RLE) bitmaps can't be read yet	עדיין לא ניתן לקרוא מפות סיביות דחוסות (RLE)
 	Compression › Color › Above Ppi	דחיסה › צבע › מעל PPI
 	Compression:	דחיסה:
@@ -3447,7 +3447,7 @@ swatch	Sand	חול
 	Section Symbol	סמל סעיף
 @msg	select (or target) objects whose appearance isn't basic	יש לבחור (או לסמן כיעד) אובייקטים שהמראה שלהם אינו בסיסי
 @msg	select a blend	יש לבחור מיזוג
-@msg	select a blend or give `id`	יש לבחור מיזוג או ספק `id`
+@msg	select a blend or give `id`	יש לבחור מיזוג או לספק `id`
 @msg	select a clip group	יש לבחור קבוצת חיתוך
 @msg	select a gradient mesh	יש לבחור רשת מעבר צבע
 @msg	select a linked image: an embedded one has no file	יש לבחור תמונה מקושרת: לתמונה מוטבעת אין קובץ
@@ -3490,9 +3490,9 @@ swatch	Sand	חול
 	Select Freeform Point	בחירת נקודה חופשית
 	Select Gradient Stop	בחירת תחנת מעבר צבע
 	Select Guides	בחירת קווי עזר
-	Select objects to see their CSS, or Generate CSS for the whole document.	יש לבחור אובייקטים כדי לראות את ה-CSS שלהם, או הפק CSS עבור המסמך כולו.
+	Select objects to see their CSS, or Generate CSS for the whole document.	יש לבחור אובייקטים כדי לראות את ה-CSS שלהם, או להפיק CSS עבור המסמך כולו.
 @msg	select objects, not layers	יש לבחור אובייקטים, לא שכבות
-@msg	select one path, or give its `id`	יש לבחור נתיב אחד, או ספק את ה-`id` שלו
+@msg	select one path, or give its `id`	יש לבחור נתיב אחד, או לספק את ה-`id` שלו
 @msg	select paths or anchor points	יש לבחור נתיבים או נקודות עוגן
 @msg	select paths to join	יש לבחור נתיבים לחיבור
 	Select Same Tint %	בחירת אחוז גוון בהיר (Tint) זהה
