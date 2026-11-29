@@ -113,8 +113,8 @@ filter	Installed	מותקנים
 	Installed · up to date	מותקן · מעודכן
 	Installer (.msi)	תוכנית התקנה (.msi)
 	Installing for {platform}	מתקין עבור {platform}
-	Installing on Linux	מתקין בלינוקס
-	Installing on Windows	מתקין ב-Windows
+	Installing on Linux	התקנה בלינוקס
+	Installing on Windows	התקנה ב-Windows
 	Installing, then restarting…	מתקין ומפעיל מחדש…
 	Installing…	מתקין…
 figcraft	Interface design and prototyping	עיצוב ממשקים ואבות-טיפוס
