@@ -3165,3 +3165,34 @@
 	Select rows, then drag a clip from the Project panel onto the selection.	יש לבחור שורות ולגרור קליפ מלוח הפרויקט אל השורות שנבחרו.
 	This updates every matching candle in all scripts.	פעולה זו תעדכן את כל קווי הטייק התואמים בכל התסריטים.
 	Final Draft export:\n    • macOS: File → Export → Script → Avid Script-Based Editing (.txt).\n    • Windows: File → Export → Document → Save as Type → Avid Script-Based Editing (.txt).	ייצוא מ-Final Draft:\n    • macOS: File → Export → Script → Avid Script-Based Editing (.txt).\n    • Windows: File → Export → Document → Save as Type → Avid Script-Based Editing (.txt).
+	Enable External Video Output	הפעלת פלט וידאו חיצוני
+	Replace File	החלפת קובץ
+	Add Custom Color	הוספת צבע מותאם אישית
+	Chapter Marker	סמן פרק
+	Choose Color…	בחירת צבע…
+	Comment Marker	סמן הערה
+	Delete Marker	מחיקת סמן
+	Edit Marker	עריכת סמן
+	Edit Marker…	עריכת סמן…
+	Manage Colors	ניהול צבעים
+	Marker Color:	צבע סמן:
+	No markers	אין סמנים
+	No sequence open	אין רצף פתוח
+	No source clip open	אין קליפ מקור פתוח
+	Notes	הערות
+	Project Colors	צבעי הפרויקט
+	Range marker	סמן טווח
+	Search markers	חיפוש סמנים
+	Web Link	קישור אינטרנט
+	Clip: {settings}	קליפ: {settings}
+	Sequence: {settings}	רצף: {settings}
+	No saved colors	אין צבעים שמורים
+	Remove saved color	הסרת צבע שמור
+	Save color	שמירת צבע
+	Select all visible markers	בחירת כל הסמנים הגלויים
+	Sequence: {name}	רצף: {name}
+	Source: {name}	מקור: {name}
+	Source: {name} (shared source markers)	מקור: {name} (סמני מקור משותפים)
+	Edit Markers	עריכת סמנים
+	Delete Markers	מחיקת סמנים
+	Open Link	פתיחת קישור
