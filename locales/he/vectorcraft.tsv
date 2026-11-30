@@ -1063,7 +1063,7 @@ swatch	Cyan Green	ציאן-ירוק
 	Delete these {count} swatches and groups?	למחוק {count} דוגמיות צבע וקבוצות אלה?
 	Delete these {n} graphic styles?	למחוק {n} סגנונות גרפיים אלה?
 	Delete this saved preset	מחיקת הגדרה קבועה מראש שמורה זו
-	Delete this {n} graphic style?	למחוק סגנון גרפי {n} זה?
+	Delete this {n} graphic style?	למחוק {n} סגנון גרפי זה?
 @plural	Delete this {n} graphic style?|Delete these {n} graphic styles?	למחוק {n} סגנון גרפי זה?|למחוק {n} סגנונות גרפיים אלה?|למחוק {n} סגנונות גרפיים אלה?
 	Delete Transparency Flattener Preset	מחיקת הגדרה קבועה מראש של משטח שקיפות
 	Delete Variable	מחיקת משתנה
@@ -3052,7 +3052,7 @@ swatch	Red	אדום
 	Redefine {name}	הגדרה מחדש של {name}
 	Redo {name}	ביצוע מחדש: {name}
 	Redo {}	ביצוע מחדש: {}
-	Reduce Colors	הפחת צבעים
+	Reduce Colors	הפחתת צבעים
 	Reduce to Basic Appearance	צמצום למראה בסיסי
 	Reduction:	הפחתה:
 	Reference Point	נקודת ייחוס
