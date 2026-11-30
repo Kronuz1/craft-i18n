@@ -98,7 +98,7 @@
 	Add Lumetri Color to clip	הוספת צבע Lumetri לקליפ
 	Add Marker	הוספת סמן
 	Add Marker (M)	הוספת סמן (M)
-	Add media to your project. Drop files anywhere in the window, or choose a source below.	הוספת מדיה לפרויקט שלך. יש לגרור קבצים לכל מקום בחלון, או לבחור מקור למטה.
+	Add media to your project. Drop files anywhere in the window, or choose a source below.	הוספת מדיה לפרויקט. יש לגרור קבצים לכל מקום בחלון, או לבחור מקור למטה.
 	Add New Caption Track…	הוספת ערוץ כתוביות חדש…
 	Add Property…	הוספת מאפיין…
 	Add Range Marker	הוספת סמן טווח
@@ -597,7 +597,7 @@
 	Core Width	רוחב ליבה
 	Corner Pin	הצמדת פינות
 	Corner Radius	רדיוס פינה
-	Couldn't open your web browser	לא ניתן היה לפתוח את דפדפן האינטרנט שלך
+	Couldn't open your web browser	לא ניתן היה לפתוח את דפדפן האינטרנט
 	Count	ספירה
 	Countdown Sound Cues	צלילי ספירה לאחור
 	Counter-clockwise	נגד כיוון השעון
@@ -621,7 +621,7 @@
 	Create Proxies…	יצירת קובצי פרוקסי…
 	Create Search Bin	יצירת סל חיפוש
 	Create Sidecar File	יצירת קובץ נלווה (Sidecar)
-	Creating {n} proxy file(s)…	יוצר {n} קובצי פרוקסי…
+	Creating {n} proxy file(s)…	יצירת {n} קובצי פרוקסי…
 	Creative	יצירתי
 	Creator	יוצר
 	Credits	קרדיטים
@@ -906,7 +906,7 @@
 	Export: no file chosen (agents: export.presets.export {path, names})	ייצוא: לא נבחר קובץ (סוכנים: export.presets.export {path, names})
 	Export: no file chosen (agents: shortcuts.export {path})	ייצוא: לא נבחר קובץ (סוכנים: shortcuts.export {path})
 	Exported graphics template to {path}	תבנית הגרפיקה יוצאה אל {path}
-	Exporting	מייצא
+	Exporting	ייצוא
 	Exporting {path}	מייצא את {path}
 	Extend Next Edit To Playhead	הארכת העריכה הבאה עד סמן הניגון
 	Extend Previous Edit To Playhead	הארכת העריכה הקודמת עד סמן הניגון
@@ -1075,7 +1075,7 @@
 	Generate Timecode	יצירת קוד זמן
 	Generate waveforms and conform audio using multithreading	יצירת צורות גל והתאמת שמע באמצעות ריבוי תהליכונים
 	Generate waveforms automatically during import	יצירת צורות גל אוטומטית במהלך הייבוא
-	Generating waveform…	יוצר צורת גל…
+	Generating waveform…	יצירת צורת גל…
 	Get Media File Properties for	קבלת מאפייני קובץ מדיה עבור
 	Get Project Notes	קבלת הערות פרויקט
 	Ghosts	דמויות רפאים
@@ -1393,7 +1393,7 @@
 	Link Media…	קישור מדיה…
 	Link to Media	קישור למדיה
 	Linked Selection	בחירה מקושרת
-	Linked {n} clip(s)	קושר/ו {n} קליפים
+	Linked {n} clip(s)	{n} קליפים קושרו
 	Liquid Distortion	עיוות נוזלי
 	Loaded “{name}”	נטען “{name}”
 	Local Drives	כוננים מקומיים
@@ -1811,7 +1811,7 @@
 	Opened {url}	נפתח {url}
 	OpenEXR	OpenEXR
 	OpenEXR Sequence	רצף OpenEXR
-	Opens in your web browser: {url}	נפתח בדפדפן האינטרנט שלך: {url}
+	Opens in your web browser: {url}	נפתח בדפדפן האינטרנט: {url}
 	Opens up the shadows	פותח ומבהיר את הצללים
 	OpenTimelineIO…	OpenTimelineIO…
 	Optical Flow	זרימה אופטית (Optical Flow)
@@ -2210,11 +2210,11 @@
 	Save Preset	שמירת הגדרה קבועה מראש
 	Save preset as:	שמירת הגדרה קבועה מראש בשם:
 	Save Project	שמירת פרויקט
-	Saved as a FilmCraft graphics template (.fcgt) in your templates folder.	נשמר כתבנית גרפיקה של FilmCraft (.fcgt) בתיקיית התבניות שלך.
+	Saved as a FilmCraft graphics template (.fcgt) in your templates folder.	נשמר כתבנית גרפיקה של FilmCraft (.fcgt) בתיקיית התבניות.
 	Saved preset “{name}”	נשמרה הגדרה קבועה מראש “{name}”
 	Saved template {path}	נשמרה תבנית {path}
 	Saves the view, columns, sort, thumbnail and font size.	שומר את התצוגה, העמודות, המיון, התמונות הממוזערות וגודל הגופן.
-	Saves this session's log and shows it in your file manager.	שומר את יומן ההפעלה הנוכחית ומציג אותו במנהל הקבצים שלך.
+	Saves this session's log and shows it in your file manager.	שמירת יומן ההפעלה הנוכחית והצגתו במנהל הקבצים.
 	Scale (Degrees)	קנה מידה (מעלות)
 	Scale Amount	כמות קנה מידה
 	Scale Attribute Times	שינוי קנה מידה של זמני תכונות
@@ -2449,7 +2449,7 @@
 	Solid Colors	צבעים מלאים
 	Solo	סולו
 	Solo safe	מוגן מסולו
-	Something went wrong while drawing the window. Your project is still open; save it to be safe.	משהו השתבש בעת ציור החלון. הפרויקט שלך עדיין פתוח; מומלץ לשמור אותו ליתר ביטחון.
+	Something went wrong while drawing the window. Your project is still open; save it to be safe.	משהו השתבש בעת ציור החלון. הפרויקט עדיין פתוח; מומלץ לשמור אותו ליתר ביטחון.
 	Sort Icons	מיון סמלים
 	Sort Order	סדר מיון
 	Source channels the selected audio clips play:	ערוצי מקור שקליפי השמע הנבחרים מנגנים:

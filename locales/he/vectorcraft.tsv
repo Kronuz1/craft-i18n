@@ -1567,7 +1567,7 @@ file-filter	Flattener presets	הגדרות קבועות מראש למשטח שק
 	Fresco	פרסקו
 	Fresco…	פרסקו…
 	from the format's public description	מהתיאור הציבורי של התבנית
-	from your earlier imports	מייבואים קודמים שלך
+	from your earlier imports	מייבואים קודמים
 	Front	חזית
 	Full Document	מסמך מלא
 	Full Justify	יישור מלא לשני הצדדים
@@ -2078,7 +2078,7 @@ swatch	Lime	ליים
 	Load Texture…	טעינת מרקם…
 	Load Variable Library…	טעינת ספריית משתנים…
 	Loaded Texture	מרקם טעון
-@msg	Loading VectorCraft…	טוען את VectorCraft…
+@msg	Loading VectorCraft…	טעינת VectorCraft…
 	Loads native code	טוען קוד מכונה מקורי
 	Local Libraries	ספריות מקומיות
 	Locate Library…	איתור ספרייה…
@@ -3389,8 +3389,8 @@ swatch	Sand	חול
 @msg	Saved {path} with {_1} note(s): {first}	נשמר {path} עם {_1} הערות: {first}
 	Saved {path} with {} note(s): {first}	נשמר {path} עם {} הערות: {first}
 	Saves the current bars, toolbar and panel layout.	שומר את הסרגלים, סרגל הכלים ופריסת החלוניות הנוכחיים.
-	Saving	שומר
-@msg	Saving	שומר
+	Saving	שמירה
+@msg	Saving	שמירה
 	Saving Poster.vectorcraft	שומר את Poster.vectorcraft
 @msg	Saving recovery data for {_1}	שומר נתוני שחזור עבור {_1}
 	Saving recovery data for {}	שומר נתוני שחזור עבור {}
@@ -3441,7 +3441,7 @@ swatch	Sand	חול
 	Search Commands…	חיפוש פקודות…
 	Search Fonts Folder	חיפוש בתיקיית גופנים
 @msg	searching a folder isn't available on the web	חיפוש בתיקייה אינו זמין בגרסת האינטרנט
-	Searching…	מחפש…
+	Searching…	חיפוש…
 @msg	Second measured segment no longer exists	המקטע המדוד השני אינו קיים עוד
 	Secondary	משני
 	Section Symbol	סמל סעיף

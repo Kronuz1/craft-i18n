@@ -47,8 +47,8 @@ month	Aug	אוג׳
 	Cancel update	ביטול עדכון
 	Checked {ago}	נבדק {ago}
 	Checked {ago} · using {sources}	נבדק {ago} · באמצעות {sources}
-	Checking for updates…	בודק עדכונים…
-	Checking…	בודק…
+	Checking for updates…	בדיקת עדכונים…
+	Checking…	בדיקה…
 	Classic apps	יישומים קלאסיים
 	Click to enlarge	לחיצה להגדלה
 	Click to reverse the order	לחיצה להיפוך הסדר
@@ -72,9 +72,9 @@ month	Dec	דצמ׳
 @msg	Download cancelled	ההורדה בוטלה
 	Download for {os}	הורדה עבור {os}
 	Download paused	ההורדה הושהתה
-	Downloading	מוריד
-	Downloading {done} of {total}	מוריד {done} מתוך {total}
-	Downloading…	מוריד…
+	Downloading	הורדה
+	Downloading {done} of {total}	הורדת {done} מתוך {total}
+	Downloading…	הורדה…
 	Downloads for {platform}	הורדות עבור {platform}
 	Downloads the new version, replaces this one and opens it again	מוריד את הגרסה החדשה, מחליף את הנוכחית ופותח אותה מחדש
 	Enlarge picture	הגדלת תמונה
@@ -112,11 +112,11 @@ filter	Installed	מותקנים
 	Installed · latest {latest}	מותקן · אחרונה {latest}
 	Installed · up to date	מותקן · מעודכן
 	Installer (.msi)	תוכנית התקנה (.msi)
-	Installing for {platform}	מתקין עבור {platform}
+	Installing for {platform}	התקנה עבור {platform}
 	Installing on Linux	התקנה בלינוקס
 	Installing on Windows	התקנה ב-Windows
-	Installing, then restarting…	מתקין ומפעיל מחדש…
-	Installing…	מתקין…
+	Installing, then restarting…	התקנה והפעלה מחדש…
+	Installing…	התקנה…
 figcraft	Interface design and prototyping	עיצוב ממשקים ואבות-טיפוס
 month	Jan	ינו׳
 	Join the ArtCraft community on Discord	הצטרפו לקהילת ArtCraft ב-Discord
@@ -137,8 +137,8 @@ column	Latest	אחרונה
 	Like {name}	כמו {name}
 	link	קישור
 @id	linux.preferred_kind	התקנת יישומים חדשים בתור
-	Loading ArtCraft Launcher…	טוען את ArtCraft Launcher…
-	Loading pictures…	טוען תמונות…
+	Loading ArtCraft Launcher…	טעינת ArtCraft Launcher…
+	Loading pictures…	טעינת תמונות…
 month	Mar	מרץ
 	Match system	התאמה למערכת
 month	May	מאי
@@ -173,7 +173,7 @@ deckcraft	Presentations and slide shows	מצגות ושקופיות
 	Questions, ideas and news from the ArtCraft team	שאלות, רעיונות וחדשות מצוות ArtCraft
 	Quit ArtCraft Launcher	יציאה מ-ArtCraft Launcher
 pdfcraft	Reading, organizing and protecting PDFs	קריאה, ארגון והגנה על קובצי PDF
-	Reconnecting…	מתחבר מחדש…
+	Reconnecting…	התחברות מחדש…
 soundcraft	Recording, editing and mixing audio	הקלטה, עריכה ומיקס של שמע
 	Reinstall	התקנה מחדש
 	Release notes	הערות שחרור
@@ -213,8 +213,8 @@ gridcraft	Spreadsheets and data	גיליונות אלקטרוניים ונתונ
 	System default	ברירת המחדל של המערכת
 	System package (recommended)	חבילת מערכת (מומלץ)
 	Tarball (.tar.gz)	ארכיון (.tar.gz)
-	The app will be moved to the Trash. Your documents and settings stay.	היישום יועבר לאשפה. המסמכים וההגדרות שלך יישארו.
-	The app will be removed. Your documents and settings stay.	היישום יוסר. המסמכים וההגדרות שלך יישארו.
+	The app will be moved to the Trash. Your documents and settings stay.	היישום יועבר לאשפה. המסמכים וההגדרות יישארו.
+	The app will be removed. Your documents and settings stay.	היישום יוסר. המסמכים וההגדרות יישארו.
 	The download is still here. It's checked again, then installed.	ההורדה עדיין כאן. היא תיבדק שוב ולאחר מכן תותקן.
 	The system manages install locations here.	המערכת מנהלת כאן את מיקומי ההתקנה.
 	These notes weren't fetched (GitHub's request limit was reached). They're on the release page.	הערות אלו לא נטענו (מגבלת הבקשות של GitHub הושגה). הן זמינות בדף הגרסה.
@@ -239,7 +239,7 @@ gridcraft	Spreadsheets and data	גיליונות אלקטרוניים ונתונ
 @id	update.notify	הצגת הודעה כשיש עדכון ליישום מותקן
 @id	update.prereleases	הכללת גרסאות קדם-שחרור (בטא ומועמדות לשחרור)
 	Updates always use the format an app was installed with.	עדכונים משתמשים תמיד בתבנית שבה היישום הותקן.
-	Updating…	מעדכן…
+	Updating…	עדכון…
 	Use default	שימוש בברירת מחדל
 vectorcraft	Vector illustration	איור וקטורי
 	Verifying checksum…	מאמת סכום ביקורת…
@@ -250,14 +250,14 @@ filmcraft	Video editing, color and sound	עריכת וידאו, צבע ושמע
 @id	view.grid	רשת
 @id	view.table	טבלה
 	Visit getartcraft.com	מעבר אל getartcraft.com
-	Waiting for another app…	ממתין ליישום אחר…
-	Waiting for other installs…	ממתין להתקנות אחרות…
+	Waiting for another app…	המתנה ליישום אחר…
+	Waiting for other installs…	המתנה להתקנות אחרות…
 	Website (coming soon)	אתר אינטרנט (בקרוב)
 	What's new	מה חדש
 	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	כאשר אפשרות זו פעילה, פתיחת המשגר משורת התפריטים מביאה את החלון שלו לשולחן העבודה הנוכחי. כאשר היא כבויה, macOS מעבירה אותך לשולחן העבודה שבו החלון נמצא.
-	Windows will remove it like any installed program. Your documents and settings stay.	Windows תסיר אותו כמו כל תוכנית מותקנת אחרת. המסמכים וההגדרות שלך יישארו.
+	Windows will remove it like any installed program. Your documents and settings stay.	Windows תסיר אותו כמו כל תוכנית מותקנת אחרת. המסמכים וההגדרות יישארו.
 wordcraft	Writing and document design	כתיבה ועיצוב מסמכים
-	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	מנהל החבילות של המערכת יסיר אותו, ועשוי לבקש את הסיסמה שלך. המסמכים וההגדרות שלך יישארו.
+	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	מנהל החבילות של המערכת יסיר אותו, ועשוי לבקש סיסמה. המסמכים וההגדרות יישארו.
 	{a} and {b}	{a} ו-{b}
 	{count} updates are available	{count} עדכונים זמינים
 	{done} downloaded	{done} הורדו
@@ -360,7 +360,7 @@ wordcraft	Writing and document design	כתיבה ועיצוב מסמכים
 	Copy for Codex (TOML)	העתקה עבור Codex (TOML)
 	Configuration copied.	התצורה הועתקה.
 	Restart {client}	הפעלה מחדש של {client}
-	Restarting {client}…	מפעיל מחדש את {client}…
+	Restarting {client}…	הפעלה מחדש של {client}…
 	The Craft gateway (craft-ai-mcp) is not installed beside the launcher.	שער התקשורת של Craft (craft-ai-mcp) אינו מותקן לצד מפעיל היישומים.
 	Quick install	התקנה מהירה
 	Added	נוסף
@@ -390,7 +390,7 @@ wordcraft	Writing and document design	כתיבה ועיצוב מסמכים
 	Open {version}	פתיחת גרסה {version}
 	Open {installed} without updating. {latest} stays available.	פתיחת {installed} ללא עדכון. הגרסה {latest} תישאר זמינה.
 	{latest} is out, but ArtCraft Launcher can't install it over this copy.	הגרסה {latest} זמינה, אך ArtCraft Launcher אינו יכול להתקין אותה במקום העותק הנוכחי.
-	Waiting for another download…	ממתין להשלמת הורדה אחרת…
+	Waiting for another download…	המתנה להשלמת הורדה אחרת…
 	Download size: {size}	גודל ההורדה: {size}
 	latest {version}	הגרסה העדכנית: {version}
 	Install version {version}	התקנת גרסה {version}
