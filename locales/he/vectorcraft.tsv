@@ -1113,9 +1113,9 @@ swatch	Cyan Green	ציאן-ירוק
 	Display Print Size at 100% Zoom	הצגת גודל הדפסה במרחק תצוגה של 100%
 	Distance:	מרחק:
 	Distort & Transform	עיוות ושינוי צורה
-	Distort Appearance	עוות מראה
-	Distort Linear Gradients	עוות מעברי צבע ליניאריים
-	Distort Pattern Fills	עוות מילויי תבנית
+	Distort Appearance	עיוות מראה
+	Distort Linear Gradients	עיוות מעברי צבע ליניאריים
+	Distort Pattern Fills	עיוות מילויי תבנית
 	Distribute Objects:	פיזור אובייקטים:
 	Distribute Spacing	פיזור מרווחים
 	Distribute Spacing:	פיזור מרווחים:
@@ -1452,7 +1452,7 @@ swatch	Espresso	אספרסו
 	File Name:	שם קובץ:
 	File or URL:	קובץ או כתובת URL:
 @msg	file version {0} is newer than this VectorCraft supports ({VERSION})	גרסת הקובץ {0} חדשה יותר מזו שגרסת VectorCraft זו תומכת בה ({VERSION})
-	File › Place… brings in an image, linked or embedded.	קובץ › מקם… מייבא תמונה, מקושרת או מוטמעת.
+	File › Place… brings in an image, linked or embedded.	קובץ › מיקום… מייבא תמונה, מקושרת או מוטמעת.
 	Files of a PDF standard can't be password-protected.	קבצים בתקן PDF אינם ניתנים להגנה בסיסמה.
 	Files of this standard tag their colours with ICC profiles.	קבצים בתקן זה מתייגים את הצבעים שלהם בפרופילי ICC.
 	Fill & Stroke	מילוי וקו מתאר
@@ -2761,7 +2761,7 @@ imageTrace	Outline	קו מתאר
 @id	pathfinder.add	pathfinder.add
 	Pathfinders:	מיזוגי צורות:
 @msg	paths contain invalid coordinates	הנתיבים מכילים קואורדינטות לא תקינות
-@msg	paths: give at least one file	paths: ספק לפחות קובץ אחד
+@msg	paths: give at least one file	paths: יש לספק לפחות קובץ אחד
 	Paths: {paths}    Anchors: {anchors}    Colors: {colors}	נתיבים: {paths}    עוגנים: {anchors}    צבעים: {colors}
 	Pattern Brush	מברשת דוגמת מילוי
 	Pattern Brush Options	אפשרויות מברשת דוגמת מילוי
@@ -3747,7 +3747,7 @@ effect	Soft	רך
 	Spacing Guides	קווי עזר לריווח
 @msg	span must be "object" or "selection", got {v}	span חייב להיות "object" או "selection", התקבל {v}
 @msg	span: "selection" places a `gradient`, not a swatch	span: "selection" ממקם `gradient`, לא דוגמית צבע
-@msg	span: "selection" places a gradient: give `gradient`	span: "selection" ממקם מעבר צבע: ספק `gradient`
+@msg	span: "selection" places a gradient: give `gradient`	span: "selection" ממקם מעבר צבע: יש לספק `gradient`
 @msg	span: "selection" places a linear or radial gradient, not a freeform one	span: "selection" ממקם מעבר צבע קווי או מעגלי, לא מעבר צבע חופשי
 @msg	span: "selection" places the gradient itself: leave out `start` and `end` (they already place it in document coordinates)	span: "selection" ממקם את מעבר הצבע עצמו: השמט את `start` ו-`end` (הם כבר ממקמים אותו בקואורדינטות המסמך)
 	Sparkle	נצנוץ
@@ -4015,7 +4015,7 @@ file-filter	Templates	תבניות
 @msg	the path has no point to continue from	לנתיב אין נקודה להמשיך ממנה
 @msg	the PDF has no pages	ל-PDF אין עמודים
 @msg	the PDF is no longer loaded	ה-PDF אינו טעון עוד
-@msg	the PDF is password-protected: give its password	ה-PDF מוגן בסיסמה: ספק את הסיסמה שלו
+@msg	the PDF is password-protected: give its password	ה-PDF מוגן בסיסמה: יש לספק את הסיסמה שלו
 @msg	the PDF password is wrong	סיסמת ה-PDF שגויה
 	The plug-in writes the whole document.	התוסף כותב את המסמך כולו.
 @msg	the pointer is beyond the plane's horizon	המצביע נמצא מעבר לאופק של המישור
