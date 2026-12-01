@@ -836,7 +836,7 @@ swatch	Coffee	קפה
 	Conflict {n} of {count}	התנגשות {n} מתוך {count}
 	Connect	חיבור
 	Connect Selected End Points	חיבור נקודות קצה נבחרות
-	Consider Open Filled Paths as Closed	התייחס לנתיבים פתוחים עם מילוי כאל סגורים
+	Consider Open Filled Paths as Closed	התייחסות לנתיבים פתוחים עם מילוי כאל סגורים
 	Consolidate All Windows	איחוד כל החלונות
 	Constrain	אילוץ
 	Constrain Angle	זווית אילוץ
@@ -1428,8 +1428,8 @@ swatch	Espresso	אספרסו
 @msg	Exported {what}	יוצא {what}
 @msg	Exported {what} with {_1} note(s): {first}	יוצא {what} עם {_1} הערות: {first}
 	Exported {what} with {} note(s): {first}	יוצא {what} עם {} הערות: {first}
-@msg	Exporting {_1}	מייצא את {_1}
-	Exporting {}	מייצא את {}
+@msg	Exporting {_1}	ייצוא {_1}
+	Exporting {}	ייצוא {}
 	Extrude & Bevel…	משיכה ושיפוע קצה…
 	Eyedropper Applies:	הטפטפת מחילה:
 	Eyedropper Options	אפשרויות טפטפת
@@ -3391,11 +3391,11 @@ swatch	Sand	חול
 	Saves the current bars, toolbar and panel layout.	שומר את הסרגלים, סרגל הכלים ופריסת החלוניות הנוכחיים.
 	Saving	שמירה
 @msg	Saving	שמירה
-	Saving Poster.vectorcraft	שומר את Poster.vectorcraft
-@msg	Saving recovery data for {_1}	שומר נתוני שחזור עבור {_1}
-	Saving recovery data for {}	שומר נתוני שחזור עבור {}
-@msg	Saving {_1}	שומר את {_1}
-	Saving {}	שומר את {}
+	Saving Poster.vectorcraft	שמירת Poster.vectorcraft
+@msg	Saving recovery data for {_1}	שמירת נתוני שחזור עבור {_1}
+	Saving recovery data for {}	שמירת נתוני שחזור עבור {}
+@msg	Saving {_1}	שמירת {_1}
+	Saving {}	שמירת {}
 	Scale Artwork with Artboard	שינוי קנה מידה של גרפיקה עם משטח היצירה
 	Scale Corners	שינוי קנה מידה של פינות
 	Scale Cursor Proportional to UI	שינוי קנה מידה של הסמן באופן יחסי לממשק

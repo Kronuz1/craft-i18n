@@ -907,7 +907,7 @@
 	Export: no file chosen (agents: shortcuts.export {path})	ייצוא: לא נבחר קובץ (סוכנים: shortcuts.export {path})
 	Exported graphics template to {path}	תבנית הגרפיקה יוצאה אל {path}
 	Exporting	ייצוא
-	Exporting {path}	מייצא את {path}
+	Exporting {path}	ייצוא {path}
 	Extend Next Edit To Playhead	הארכת העריכה הבאה עד סמן הניגון
 	Extend Previous Edit To Playhead	הארכת העריכה הקודמת עד סמן הניגון
 	Extend Selected Edit to Playhead	הארכת העריכה הנבחרת עד סמן הניגון
@@ -1332,7 +1332,7 @@
 	Label Color Presets	הגדרות קבועות מראש לצבעי תוויות
 	Label Colors	צבעי תוויות
 	Label Defaults	ברירות מחדל לתוויות
-	Label speakers	תייג דוברים
+	Label speakers	תיוג דוברים
 	Labels…	תוויות…
 	Large blocks resolving to the picture over the first second	בלוקים גדולים המתבהרים לתמונה במהלך השנייה הראשונה
 	Large centred title, accent rule and subtitle.	כותרת גדולה ממורכזת, קו הדגשה וכותרת משנה.
