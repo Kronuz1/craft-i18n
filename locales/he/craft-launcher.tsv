@@ -181,7 +181,7 @@ soundcraft	Recording, editing and mixing audio	הקלטה, עריכה ומיקס
 column	Released	תאריך פרסום
 	Released {date}	פורסם ב-{date}
 	Releases	גרסאות
-	Removing…	מסיר…
+	Removing…	הסרה…
 	Replace what's there?	להחליף את מה שקיים שם?
 	Resume download	המשך הורדה
 	Retry install	ניסיון התקנה חוזר
@@ -242,8 +242,8 @@ gridcraft	Spreadsheets and data	גיליונות אלקטרוניים ונתונ
 	Updating…	עדכון…
 	Use default	שימוש בברירת מחדל
 vectorcraft	Vector illustration	איור וקטורי
-	Verifying checksum…	מאמת סכום ביקורת…
-	Verifying…	מאמת…
+	Verifying checksum…	אימות סכום ביקורת…
+	Verifying…	אימות…
 	Version {latest}	גרסה {latest}
 	Version {version} installed	גרסה {version} מותקנת
 filmcraft	Video editing, color and sound	עריכת וידאו, צבע ושמע
@@ -254,7 +254,7 @@ filmcraft	Video editing, color and sound	עריכת וידאו, צבע ושמע
 	Waiting for other installs…	המתנה להתקנות אחרות…
 	Website (coming soon)	אתר אינטרנט (בקרוב)
 	What's new	מה חדש
-	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	כאשר אפשרות זו פעילה, פתיחת המשגר משורת התפריטים מביאה את החלון שלו לשולחן העבודה הנוכחי. כאשר היא כבויה, macOS מעבירה אותך לשולחן העבודה שבו החלון נמצא.
+	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	כאשר אפשרות זו פעילה, פתיחת המשגר משורת התפריטים מביאה את החלון שלו לשולחן העבודה הנוכחי. כאשר היא כבויה, macOS מעבירה אל שולחן העבודה שבו החלון נמצא.
 	Windows will remove it like any installed program. Your documents and settings stay.	Windows תסיר אותו כמו כל תוכנית מותקנת אחרת. המסמכים וההגדרות יישארו.
 wordcraft	Writing and document design	כתיבה ועיצוב מסמכים
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	מנהל החבילות של המערכת יסיר אותו, ועשוי לבקש סיסמה. המסמכים וההגדרות יישארו.
@@ -460,5 +460,5 @@ wordcraft	Writing and document design	כתיבה ועיצוב מסמכים
 	Go back	חזרה לגרסה קודמת
 	Go back to {version}?	לחזור לגרסה {version}?
 	Going back to an older version of {app} isn't available for this kind of install yet.	חזרה לגרסה קודמת של {app} עדיין אינה זמינה עבור סוג התקנה זה.
-	{app} {installed} isn't published, so if going back to {chosen} fails, the launcher reinstalls {fallback} instead. That's most likely the version you have.	הגרסה {installed} של {app} אינה זמינה להורדה, ולכן אם החזרה לגרסה {chosen} תיכשל, מנהל היישומים יתקין מחדש את {fallback} במקומה. סביר שזו הגרסה המותקנת אצלך.
+	{app} {installed} isn't published, so if going back to {chosen} fails, the launcher reinstalls {fallback} instead. That's most likely the version you have.	הגרסה {installed} של {app} אינה זמינה להורדה, ולכן אם החזרה לגרסה {chosen} תיכשל, מנהל היישומים יתקין מחדש את {fallback} במקומה. סביר שזו הגרסה המותקנת.
 	{app} {version} isn't published any more, so it couldn't be put back if going back fails.	הגרסה {version} של {app} אינה זמינה עוד להורדה, ולכן לא ניתן יהיה לשחזר אותה אם החזרה לגרסה קודמת תיכשל.
