@@ -1171,8 +1171,8 @@ swatch	Cyan Green	ציאן-ירוק
 	Down (right reading)	למטה (קריאה תקינה)
 	Download:	הורדה:
 @msg	Downloaded {_1} file(s)	הורדו {_1} קבצים
-	Downloaded {what}	{what} הורד
-@msg	Downloaded {what}	{what} הורד
+	Downloaded {what}	ההורדה של {what} הושלמה
+@msg	Downloaded {what}	ההורדה של {what} הושלמה
 	Downloaded {} file(s)	הורדו {} קבצים
 	Drag	גרירה
 	Drag a handle	גרירת ידית
@@ -4880,7 +4880,7 @@ swatch	Yellow Green	צהוב-ירוק
 	Stroke	קו מתאר
 	Stroke Color	צבע קו מתאר
 	Stroke Gradient	מעבר צבע לקו מתאר
-	Stroke Length	אורך משיכת קו
+	Stroke Length	אורך קו מתאר
 	Stroke Options	אפשרויות קו מתאר
 	Stroke Pattern	דוגמה לקו מתאר
 	Stroke:	קו מתאר:
