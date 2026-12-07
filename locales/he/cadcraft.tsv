@@ -1509,3 +1509,10 @@ menu	View	תצוגה
 	Version {version}	גרסה {version}
 	White	לבן
 	Yellow	צהוב
+
+# Text justification and height matching prompts
+	Enter a justification option	יש לבחור אפשרות יישור
+	Enter a base point option for scaling	יש לבחור אפשרות לנקודת בסיס לשינוי קנה המידה
+	Specify new height	יש לציין גובה חדש
+	Match object	התאמה לאובייקט
+	Select a text object with the height to match	יש לבחור אובייקט טקסט שגובהו ישמש להתאמה

@@ -483,3 +483,7 @@ Written by Lucas Batista (@batistalucasv) with AI assistance from the plain mean
 ## CADCraft: Hebrew current catalog reconciliation (2026-11-27)
 
 84 existing Hebrew draft rows from @hrb9’s CADCraft #3284 (900bac86), checked against CADCraft main a3ed0682; shared prior source coverage also includes @nocturney’s CADCraft #3210 (33e4068f, AI-assisted). 19 imperative labels refined to Hebrew action nouns (plus 3 pre-existing `Bring ...` labels in CADCraft and VectorCraft) reviewed by @hrb9; AI-assisted translations with independent native-speaker and live RTL validation still pending.
+
+## CADCraft: Hebrew text justification and height matching (2026-12-07)
+
+Five original clean-room Hebrew translations prepared by @nocturney with ChatGPT assistance, from the English prompts and keyword in `cadcraft@1dab966fad8ca5b47dc90700a04b37eebc254b5a`, `crates/engine/src/cmd/text_justify.rs` (lines 337, 518–528). Independent native-speaker and live RTL validation pending.
