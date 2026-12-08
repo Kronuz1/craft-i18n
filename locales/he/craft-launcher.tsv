@@ -462,3 +462,387 @@ wordcraft	Writing and document design	כתיבה ועיצוב מסמכים
 	Going back to an older version of {app} isn't available for this kind of install yet.	חזרה לגרסה קודמת של {app} עדיין אינה זמינה עבור סוג התקנה זה.
 	{app} {installed} isn't published, so if going back to {chosen} fails, the launcher reinstalls {fallback} instead. That's most likely the version you have.	הגרסה {installed} של {app} אינה זמינה להורדה, ולכן אם החזרה לגרסה {chosen} תיכשל, מנהל היישומים יתקין מחדש את {fallback} במקומה. סביר שזו הגרסה המותקנת.
 	{app} {version} isn't published any more, so it couldn't be put back if going back fails.	הגרסה {version} של {app} אינה זמינה עוד להורדה, ולכן לא ניתן יהיה לשחזר אותה אם החזרה לגרסה קודמת תיכשל.
+
+# Reconciled from storytold/craft-launcher#891 (d6e0a32d)
+anicraft	2D vector animation	אנימציה וקטורית ב-2D
+texturecraft	3D texture painting	ציור טקסטורות בתלת־ממד
+	A change applies the next time an AI app connects. One that is running keeps the apps it started with.	השינוי יחול בפעם הבאה שיישום AI יתחבר. יישום שכבר פועל ממשיך עם היישומים שאיתם הופעל.
+	A source you add isn't reviewed: add only indexes you trust. Every font is still checked against its index before it is used.	מקור שנוסף ידנית אינו נסקר: יש להוסיף רק אינדקסים מהימנים. כל גופן עדיין נבדק מול האינדקס שלו לפני השימוש.
+	About this app	אודות יישום זה
+	Add a community app	הוספת יישום קהילה
+	Add a source	הוספת מקור
+	Add connection	הוספת חיבור
+	Added. It downloads once downloads are allowed.	נוסף. ההורדה תתחיל לאחר מתן אפשרות להורדות.
+	Agent apps	יישומי סוכנים
+	AI connections	חיבורי AI
+artcraft	AI image and video creation	יצירת תמונות ווידאו באמצעות AI
+	AI provider connections are not configurable in this build yet.	לא ניתן להגדיר חיבורי ספקי AI בגרסה זו עדיין.
+	All apps	כל היישומים
+	All categories	כל הקטגוריות
+	All fonts	כל הגופנים
+	All installed apps	כל היישומים המותקנים
+	All sources	כל המקורות
+	All types	כל הסוגים
+	All users	לכל המשתמשים
+	All {count} installed apps. An app you install later is included.	כל {count} היישומים המותקנים. יישום שיותקן בהמשך ייכלל גם הוא.
+	Allow downloads to update	מתן אפשרות לעדכון הורדות
+	Allow MCP connections for Nightly apps	מתן אפשרות לחיבורי MCP ליישומי Nightly
+	Allow MCP connections to Craft apps	מתן אפשרות לחיבורי MCP ליישומי Craft
+	Also update desktop and Start menu shortcut icons when you set a custom app icon	עדכון סמלי קיצורי הדרך בשולחן העבודה ובתפריט התחלה בעת הגדרת סמל יישום מותאם אישית
+	Also update the app's menu icon when you set a custom app icon	עדכון סמל היישום בתפריט בעת הגדרת סמל יישום מותאם אישית
+@plural	Announcements, {n} unread|Announcements, {n} unread	הודעות, {n} שלא נקראה|הודעות, {n} שלא נקראו|הודעות, {n} שלא נקראו
+	Any language	כל שפה
+	Any script	כל כתב
+	API & Local Models	API ומודלים מקומיים
+	App access	גישת יישומים
+	App size	גודל היישום
+	App website	אתר היישום
+	Apps agents can use	יישומים הזמינים לסוכנים
+	Apps MCP clients can use	יישומים הזמינים ללקוחות MCP
+	Apps without a choice of their own use the default connection.	יישומים ללא בחירה ייעודית משתמשים בחיבור ברירת המחדל.
+	ArtCraft apps only · Community apps keep their own icons	יישומי ArtCraft בלבד · יישומי קהילה שומרים על הסמלים שלהם
+@msg	ArtCraft Launcher couldn't start its window on {backend}: {e}	ArtCraft Launcher לא הצליח לפתוח את החלון על {backend}: {e}
+	Ask for permission once	בקשת הרשאה פעם אחת
+column	Author	יוצר
+	Available in Developer Builds	זמין בגרסאות פיתוח
+	Available Version	גרסה זמינה
+	Available · {date}	זמינה · {date}
+	Available: {version}	זמינה: {version}
+	Back to top	חזרה לראש הדף
+	Back up important files. Files saved in Nightly may not open in Stable.	יש לגבות קבצים חשובים. קבצים שנשמרו ב-Nightly עלולים שלא להיפתח בגרסה היציבה.
+texturecraft	Bake mesh maps and use smart materials.	אפיית מפות רשת ושימוש בחומרים חכמים.
+	Before resetting	לפני האיפוס
+	Before you reset, copy the settings file from the config folder.	לפני האיפוס, מומלץ להעתיק את קובץ ההגדרות מתיקיית התצורה.
+	Beta	בטא
+	Beta gets features early and can replace your stable installation. Each app can override this.	ערוץ הבטא מספק תכונות מוקדמות ועלול להחליף את ההתקנה היציבה. כל יישום יכול לעקוף הגדרה זו.
+	Browse by Craft app	עיון לפי יישום Craft
+	Browse community projects on craft.ing.	עיון בפרויקטי קהילה באתר craft.ing.
+	Build details	פרטי הגרסה
+	Build info is outdated.	פרטי הגרסה אינם עדכניים.
+materialcraft	Build materials with node graphs.	בניית חומרים באמצעות גרפי צמתים.
+	Build {id}	בנייה {id}
+	Built-in index	אינדקס מובנה
+	By {name}	מאת {name}
+	Catalog order	סדר הקטלוג
+	Catalog source	מקור הקטלוג
+	Change app access	שינוי גישת יישומים
+	Change icon	שינוי סמל
+	Change moves the downloads there, into a folder of the launcher's own.	שינוי מעביר את ההורדות לשם, אל תיקייה ייעודית של תוכנת ההפעלה.
+	Changed since added	השתנה מאז ההוספה
+	Changing this comes later.	האפשרות לשינוי הגדרה זו תגיע בהמשך.
+	Check details	פרטי הבדיקה
+	Check for updates to install.	יש לבדוק עדכונים כדי להתקין.
+	Check for updates.	יש לבדוק עדכונים.
+	Check now	בדיקה עכשיו
+	Choose which Craft apps AI agents can use.	בחירת יישומי Craft הזמינים לסוכני AI.
+	Choose which Craft apps MCP clients can use.	בחירת יישומי Craft הזמינים ללקוחות MCP.
+anicraft	Classic tweens with eight easing presets and custom ease curves, plus shape tweens that morph one vector contour into another.	הנפשות ביניים קלאסיות עם שמונה תבניות easing ועקומות מותאמות אישית, וכן הנפשות צורה שהופכות מתאר וקטורי אחד לאחר.
+	Clear all	ניקוי הכול
+	Clear cache	ניקוי מטמון
+	Clears settings and caches. Installed apps and your files stay.	ניקוי הגדרות ומטמונים. היישומים המותקנים והקבצים האישיים נשמרים.
+	Close matches for “{query}”	התאמות קרובות עבור “{query}”
+materialcraft	Combine noises, patterns and filters.	שילוב רעשים, דוגמאות ומסננים.
+	Comfortable	מרווח
+	Comfortable gives controls more room.	תצוגה מרווחת מעניקה יותר מרווח לפקדים.
+	Coming later, once review and signing are in place.	יגיע בהמשך, לאחר השלמת מנגנון הבדיקה והחתימה.
+	Coming later. The launcher does not install or update extensions yet.	יגיע בהמשך. תוכנת ההפעלה אינה מתקינה או מעדכנת הרחבות עדיין.
+	Coming later. The launcher does not load plugins from a folder yet.	יגיע בהמשך. תוכנת ההפעלה אינה טוענת תוספים מתיקייה עדיין.
+	Coming later. The launcher shows the connections saved for the Craft apps. It cannot add, change or test one yet.	יגיע בהמשך. תוכנת ההפעלה מציגה את החיבורים השמורים עבור יישומי Craft. היא אינה יכולה להוסיף, לשנות או לבדוק חיבור עדיין.
+	Compact	צפוף
+	Config & logs	הגדרות ויומנים
+	Config file	קובץ תצורה
+	Connection lost	החיבור אבד
+	Copy diagnostics	העתקת נתוני אבחון
+	Copy path	העתקת נתיב
+	Couldn't change where new fonts go: {e}	לא ניתן לשנות את יעד ההתקנה של גופנים חדשים: {e}
+	Couldn't clear the cache: {e}	לא ניתן לנקות את המטמון: {e}
+	Couldn't export the settings: {e}	לא ניתן לייצא את ההגדרות: {e}
+	Couldn't move the downloads: {e}	לא ניתן היה להעביר את ההורדות: {e}
+	Couldn't open the folder: {e}	לא ניתן לפתוח את התיקייה: {e}
+	Couldn’t check for developer builds.	לא ניתן היה לבדוק אם יש גרסאות פיתוח.
+	Couldn’t check {app} for updates: {reason}	לא ניתן היה לבדוק עדכונים עבור {app}: {reason}
+	Couldn’t finish installing the {app} developer build: {reason}	לא ניתן היה להשלים את התקנת גרסת הפיתוח של {app}: {reason}
+	Couldn’t finish uninstalling the {app} developer build: {reason}	לא ניתן היה להשלים את הסרת גרסת הפיתוח של {app}: {reason}
+	Couldn’t open the {app} developer build: {reason}	לא ניתן היה לפתוח את גרסת הפיתוח של {app}: {reason}
+	Couldn’t show the {app} developer build: {reason}	לא ניתן היה להציג את גרסת הפיתוח של {app}: {reason}
+	Couldn’t verify the latest build.	לא ניתן היה לאמת את הגרסה העדכנית ביותר.
+materialcraft	Create tileable PBR materials and export texture maps.	יצירת חומרי PBR מרוצפים וייצוא מפות טקסטורה.
+	Credentials & routing	אישורים וניתוב
+	Current Version	גרסה נוכחית
+	Custom app icons	סמלי יישומים מותאמים אישית
+	Custom icon	סמל מותאם אישית
+	Default channel	ערוץ ברירת המחדל
+	Default icon	סמל ברירת מחדל
+	Density	צפיפות
+	Developer builds need attention.	גרסאות פיתוח דורשות תשומת לב.
+	Diagnostics	אבחון
+	Diagnostics & backup	אבחון וגיבוי
+	Diagnostics copied.	נתוני האבחון הועתקו.
+	Discover	גילוי
+	Disk	כונן
+	Disk & folders	כונן ותיקיות
+	Downloading the sources…	הורדת המקורות…
+	Downloading {name} {version}	הורדת {name} {version}
+	Downloads and installs app updates in the background.	הורדה והתקנה של עדכוני יישומים ברקע.
+	Downloads cache	מטמון הורדות
+	Downloads cache cleared	מטמון ההורדות נוקה
+	Drive {name}	כונן {name}
+	Each Nightly installs alongside its Stable app, with separate settings and data.	כל גרסת Nightly מותקנת לצד היישום היציב שלה, עם הגדרות ונתונים נפרדים.
+	Empty uses the default server. Installs try it first.	שדה ריק משתמש בשרת ברירת המחדל. ההתקנות מנסות אותו תחילה.
+	Enable Nightly builds	הפעלת גרסאות Nightly
+	Enable Nightly builds first. Stays off by default even when Nightly builds are enabled.	יש להפעיל גרסאות Nightly תחילה. נשאר כבוי כברירת מחדל גם כאשר גרסאות Nightly פעילות.
+	Enable Nightly builds?	האם להפעיל גרסאות Nightly?
+	Enable Nightly builds…	הפעלת גרסאות Nightly…
+	Enabling discovery does not install any apps.	הפעלת הגילוי אינה מתקינה יישומים כלשהם.
+	Every Craft app reads its fonts from this folder.	כל יישום Craft קורא את הגופנים שלו מתיקייה זו.
+	Experimental apps with separate installations, settings and data.	יישומים ניסיוניים עם התקנות, הגדרות ונתונים נפרדים.
+	Experimental builds may crash or lose unsaved work.	גרסאות ניסיוניות עלולות לקרוס או לאבד עבודה שלא נשמרה.
+	Export a copy of app.ron or grab diagnostics before resetting launcher state.	ייצוא עותק של app.ron או העתקת נתוני אבחון לפני איפוס מצב תוכנת ההפעלה.
+	Export settings…	ייצוא הגדרות…
+	Extensions	הרחבות
+	Extensions from other makers	הרחבות ממפתחים אחרים
+	Extra plugin folder	תיקיית תוספים נוספת
+anicraft	Familiar by design	מוכר ואינטואיטיבי מהיסוד
+	Favourites	מועדפים
+	Feature flag	דגל תכונה
+	Featured	מומלצים
+	Files saved by a newer version may not open in an older one.	קבצים שנשמרו בגרסה חדשה יותר עלולים שלא להיפתח בגרסה ישנה יותר.
+	Filter extensions	סינון הרחבות
+	Filters	מסננים
+craft-anything	Find out how any software works, then craft your own	לגלות כיצד כל תוכנה פועלת, וליצור בעצמך
+	Finish or cancel downloads before clearing the cache	יש לסיים או לבטל הורדות לפני ניקוי המטמון
+	Flag key	מפתח דגל
+	Follow the system or choose a mode.	התאמה למערכת או בחירת מצב.
+	Font sources	מקורות גופנים
+	Fonts download from their sources only when you install one. Every Craft app shares this setting.	גופנים יורדים ממקורותיהם רק בעת התקנת גופן. כל יישומי Craft חולקים הגדרה זו.
+	Fonts you haven't installed show a preview from the font server.	גופנים שטרם הותקנו מציגים תצוגה מקדימה משרת הגופנים.
+	Full release notes	הערות שחרור מלאות
+	Gallery	גלריה
+	Hidden (off)	מוסתר (כבוי)
+	How often the launcher looks for new versions.	תדירות בדיקת גרסאות חדשות.
+	Icon size	גודל סמל
+	Includes apps you install later.	כולל יישומים שיותקנו בהמשך.
+	Index address	כתובת אינדקס
+	Install scope	היקף התקנה
+	Install updates automatically	התקנת עדכונים אוטומטית
+	Installation	התקנה
+	Installed apps	יישומים מותקנים
+	Installed for all users. Moving it needs the launcher's signed helper, which is not available yet.	מותקן עבור כל המשתמשים. העברתו דורשת את רכיב העזר החתום של תוכנת ההפעלה, שטרם זמין.
+	Installed for the Craft apps only: the copy into the system font folder was refused	הותקן עבור יישומי Craft בלבד: ההעתקה לתיקיית הגופנים של המערכת נדחתה
+	Installed with	הותקן באמצעות
+	Installed · {date}	מותקנת · {date}
+	Installed: {version}	מותקנת: {version}
+	Installer cache	מטמון התקנות
+	Installing {version} keeps it pinned.	התקנת {version} שומרת עליה מוצמדת.
+	It may have bugs, performance and stability issues, and unfinished work.	הוא עשוי לכלול תקלות, בעיות ביצועים ויציבות ועבודה שטרם הושלמה.
+	Keep fonts in Craft apps only	שמירת גופנים ליישומי Craft בלבד
+	Keep running in the tray	המשך פעולה במגש המערכת
+	Key saved	המפתח נשמר
+	Last seen	נראתה לאחרונה
+	Last seen · {date}	נראתה לאחרונה · {date}
+	Last seen: {version}	נראתה לאחרונה: {version}
+	Launch options	אפשרויות הפעלה
+	Launcher color palette.	ערכת הצבעים של המשגר.
+	Live preview	תצוגה מקדימה חיה
+materialcraft	Live previews	תצוגות מקדימות חיות
+	Local connections	חיבורים מקומיים
+	Lock card order	נעילת סדר הכרטיסים
+mailcraft	Mail, calendar and contacts	דואר, לוח שנה ואנשי קשר
+	Make every pixel yours	התאמה אישית של כל פיקסל
+	Manage	ניהול
+	Manage {name}	ניהול {name}
+	Mark all read	סימון הכול כנקרא
+texturecraft	Materials	חומרים
+	MCP clients	לקוחות MCP
+	MCP config preview	תצוגה מקדימה של תצורת MCP
+	MCP connections	חיבורי MCP
+	Measuring…	מדידה…
+texturecraft	Mesh maps	מפות רשת
+	Migrate Flatpak bundles to ArtCraft OCI (experimental)	העברת חבילות Flatpak אל ArtCraft OCI (ניסיוני)
+	Mode, Density, Text size and Icon size change this preview as you choose them. Text size scales text only; Icon size scales app icons.	המצב, הצפיפות, גודל הטקסט וגודל הסמל מעדכנים תצוגה מקדימה זו מיד עם בחירתם. גודל הטקסט משפיע על טקסט בלבד; גודל הסמל משפיע על סמלי היישומים.
+	Model files the Craft apps share. Change the folder in an app's AI settings.	קובצי מודלים שיישומי Craft משתפים. ניתן לשנות את התיקייה בהגדרות ה-AI של יישום.
+	Move {name}	העברת {name}
+	Moving downloads…	העברת ההורדות…
+	Moving…	העברה…
+	Network	רשת
+	New apps stay off until you turn them on.	יישומים חדשים נשארים כבויים עד להפעלתם ידנית.
+	New on craft.ing	חדש ב-craft.ing
+	Nightly apps don't take MCP connections yet.	יישומי Nightly אינם מקבלים חיבורי MCP עדיין.
+	Nightly builds are off	גרסאות Nightly כבויות
+	Nightly builds are on	גרסאות Nightly פעילות
+	Nightly only	Nightly בלבד
+	Nightly settings	הגדרות Nightly
+	No AI connection is saved yet.	טרם נשמר חיבור AI.
+	No app has chosen a connection of its own.	אף יישום לא בחר חיבור ייעודי משלו.
+	No app matches the search.	אף יישום אינו תואם לחיפוש.
+	No developer builds available · checked {ago}	אין גרסאות פיתוח זמינות · נבדק {ago}
+	No fonts found	לא נמצאו גופנים
+	No installed Craft app works with agents yet.	אף יישום Craft מותקן אינו תומך בסוכנים עדיין.
+	No installed Craft app works with MCP yet.	אף יישום Craft מותקן אינו תומך ב-MCP עדיין.
+	No matching extensions	אין הרחבות תואמות
+	No shortcut to update	אין קיצור דרך לעדכון
+	No stable release	אין גרסה יציבה
+	No supported AI app was found on this computer.	לא נמצא יישום AI נתמך במחשב זה.
+	No verified build information.	אין פרטי גרסה מאומתים.
+materialcraft	Node graphs	גרפי צמתים
+	Not checked yet.	טרם נבדק.
+	Not curated	ללא אוצרות
+notecraft	Notes, notebooks and canvas pages	הערות, מחברות ודפי קנבס
+	Notify me when an update is ready	התראה כאשר עדכון מוכן
+	Off: installing also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.	כבוי: ההתקנה מעתיקה גופנים גם לתיקיית הגופנים של המערכת עבור כל היישומים. גופנים שכבר הותקנו שומרים על ההגדרה שלהם.
+	Official	רשמי
+	On this computer	במחשב זה
+	On update, switch first party apps when the matching package is available. Otherwise, keep using bundles.	בעדכון, מעבר של יישומי ArtCraft לחבילה המתאימה כשהיא זמינה. אחרת, המשך שימוש בחבילות (bundles).
+	One prompt covers every app when you update them all.	אישור אחד מכסה את כל היישומים בעת עדכון כולל.
+	Online	מקוון
+	Only apps I choose	רק יישומים שנבחרו
+	Only show apps made by the Craft team.	הצגת יישומים שנוצרו בידי צוות Craft בלבד.
+	Open apps	פתיחת יישומים
+	Open cache	פתיחת מטמון
+	Open config	פתיחת הגדרות
+	Open Discord	פתיחת Discord
+	Open Extensions	פתיחת הרחבות
+	Open fonts folder	פתיחת תיקיית הגופנים
+	Open logs	פתיחת יומנים
+	Open models	פתיחת מודלים
+	Open on the current desktop	פתיחה בשולחן העבודה הנוכחי
+	Open {name}	פתיחת {name}
+anicraft	Open-source 2D vector animation, built in pure Rust.	אנימציה וקטורית ב-2D בקוד פתוח, בנויה ב-Rust טהור.
+	Opens ArtCraft Launcher when you sign in.	פתיחת ArtCraft Launcher בעת הכניסה למערכת.
+	Overview	סקירה כללית
+texturecraft	Paint materials on 3D models and export textures.	ציור חומרים על גבי מודלים בתלת־ממד וייצוא טקסטורות.
+texturecraft	Paint textures on 3D models.	ציור טקסטורות על גבי מודלים בתלת־ממד.
+solidcraft	Parametric 3D CAD	תיב״ם תלת־ממדי פרמטרי
+loopcraft	Pattern-based music workstation	תחנת עבודה מוזיקלית מבוססת תבניות
+	Per user	למשתמש הנוכחי
+	Pinned to {version}	מוצמד לגרסה {version}
+	Platform	פלטפורמה
+materialcraft	Preview materials in 2D and on 3D models.	תצוגה מקדימה של חומרים בדו-ממד ועל גבי מודלים בתלת-ממד.
+materialcraft	Procedural material design	עיצוב חומרים פרוצדורלי
+	Program folder	תיקיית התוכנית
+	Proxy	שרת פרוקסי
+	Publisher	מפרסם
+	Publisher (craft.ing)	מפרסם (craft.ing)
+	Puts every setting back to its default and clears the download cache. Installed apps and your files stay.	השבת כל ההגדרות לברירת המחדל וניקוי מטמון ההורדות. היישומים המותקנים והקבצים האישיים נשמרים.
+	Release	גרסה
+	Release channel	ערוץ הפצה
+	Release history	היסטוריית גרסאות
+	Released {date} · {channel}	פורסם ב-{date} · {channel}
+	Remove {source}	הסרת {source}
+	Reset filters	איפוס מסננים
+	Reset icon	איפוס סמל
+	Reset the launcher	איפוס תוכנת ההפעלה
+	Retry	ניסיון חוזר
+	Runtime & folders	סביבת ריצה ותיקיות
+	Safety	בטיחות
+	Saved keys	מפתחות שמורים
+	Scales interface text.	שינוי קנה המידה של טקסט הממשק.
+	Scales text only. Controls and icons stay the same size.	שינוי קנה המידה של הטקסט בלבד. פקדים וסמלים נשארים באותו גודל.
+	Script	כתב
+	Search apps, fonts	חיפוש יישומים, גופנים
+	Search apps, fonts, extensions	חיפוש יישומים, גופנים והרחבות
+	Search fonts	חיפוש גופנים
+	Search installed apps	חיפוש יישומים מותקנים
+	Set icon	הגדרת סמל
+	Sets app icon size on cards in Apps and Nightly.	קביעת גודל סמל היישום בכרטיסים ביישומים וב-Nightly.
+	Sets the app icon size on catalog cards.	קביעת גודל סמל היישום בכרטיסי הקטלוג.
+	Settings exported.	ההגדרות יוצאו.
+	Settings were reset.	ההגדרות אופסו.
+	Settings were reset. The download cache was not cleared: {e}	ההגדרות אופסו. מטמון ההורדות לא נוקה: {e}
+	Shared AI models	מודלי AI משותפים
+	Shared folder	תיקייה משותפת
+	Shared fonts	גופנים משותפים
+	Shortcut is shared by all users	קיצור הדרך משותף לכל המשתמשים
+	Shortcut not updated	קיצור הדרך לא עודכן
+	Shortcut updated	קיצור הדרך עודכן
+	Show in folder	הצגה בתיקייה
+	Show less	הצגת פחות
+	Shows a notification when an installed app has an update.	הצגת התראה כאשר קיים עדכון ליישום מותקן.
+	Shows the window on the desktop you are using.	מציג את החלון בשולחן העבודה הפעיל כעת.
+	Snippet copied by Copy JSON	הקטע שהועתק באמצעות העתקת JSON
+	Some apps couldn’t be checked.	לא ניתן היה לבדוק חלק מהיישומים.
+	Some apps still need to be checked.	חלק מהיישומים עדיין דורשים בדיקה.
+	Sort available: {order}	מיון זמין: {order}
+	Source code	קוד מקור
+	Space used by apps	נפח בשימוש יישומים
+anicraft	Stage, tools, timeline, layers, keyframes, Properties and Library sit where animators expect them, with onion skinning for in-betweening.	במה, כלים, ציר זמן, שכבות, פריימי מפתח, מאפיינים וספרייה נמצאים בדיוק במקום שבו אנימטורים מצפים למצוא אותם, עם שקיפות שכבות (onion skinning) להשלמת פריימי ביניים.
+	Start at login	הפעלה בעת הכניסה
+	Start with Windows	הפעלה עם Windows
+	Stay on the newest version, or keep one you choose.	הישארות בגרסה החדשה ביותר או שמירה על גרסה נבחרת.
+	Storage	אחסון
+	Storage locations	מיקומי אחסון
+	Styles & source	סגנונות ומקור
+	Support	תמיכה
+	Test all connections	בדיקת כל החיבורים
+	Text size	גודל טקסט
+	The configuration shows here while the Craft gateway is installed.	התצורה מוצגת כאן כל עוד שער Craft מותקן.
+	The developer channel is updated automatically every night with the latest code. {warning} Please use the stable channel for important work.	ערוץ הפיתוח מתעדכן אוטומטית בכל לילה בקוד העדכני ביותר. {warning} לעבודה חשובה מומלץ להשתמש בערוץ היציב.
+	The font is no longer installed, so it was not shared	הגופן אינו מותקן עוד, ולכן לא שותף
+	The index at this address isn't the one first downloaded from it. Check the source before installing from it.	האינדקס בכתובת זו אינו זהה לאינדקס שהורד ממנה במקור. יש לבדוק את המקור לפני התקנה ממנו.
+	The launcher follows your system language unless you pick one.	תוכנת ההפעלה משתמשת בשפת המערכת אלא אם נבחרה שפה אחרת.
+	The launcher lists extensions from craft.ing. It does not install or track them yet.	תוכנת ההפעלה מציגה הרחבות מ-craft.ing. היא אינה מתקינה או עוקבת אחריהן עדיין.
+	The OCI repository is a preview with GPG verification disabled.	מאגר ה-OCI הוא תצוגה מקדימה שבה אימות GPG מושבת.
+	The source couldn't be added: {error}	לא ניתן להוסיף את המקור: {error}
+	The source couldn't be removed: {error}	לא ניתן להסיר את המקור: {error}
+	The system's installer keeps this copy, so the launcher can't move it.	מתקין המערכת שומר עותק זה, ולכן תוכנת ההפעלה אינה יכולה להעביר אותו.
+	Themes and presets	ערכות נושא והגדרות קבועות מראש
+	This build can’t be installed.	לא ניתן להתקין גרסה זו.
+	This cannot be undone.	פעולה זו אינה ניתנת לביטול.
+	This computer has no shared font folder.	במחשב זה אין תיקיית גופנים משותפת.
+	This page shows only while the flag is on.	דף זה מוצג רק כאשר הדגל מופעל.
+	Top rated	בעלי הדירוג הגבוה ביותר
+	Tray status	מצב מגש המערכת
+	Try checking again.	ניתן לנסות לבדוק שוב.
+	Turn off Nightly builds	כיבוי גרסאות Nightly
+	Turning this off keeps installed Nightly copies and their data.	כיבוי אפשרות זו שומר על עותקי Nightly המותקנים ועל הנתונים שלהם.
+anicraft	Tweens that ease	הנפשות ביניים עם האצה והאטה
+	UI engine	מנוע ממשק משתמש
+	Unlock card order	שחרור נעילת סדר הכרטיסים
+	Unread	לא נקראו
+	Up to date · checked {ago}	מעודכן · נבדק לפני {ago}
+	Update all	עדכון הכול
+	Update app shortcuts	עדכון קיצורי דרך של יישומים
+	Update available · {date}	עדכון זמין · {date}
+	Update extensions automatically	עדכון הרחבות אוטומטי
+	Update sources	עדכון מקורות
+	Uses the proxy environment variables, then the system proxy. Automatic configuration is not supported.	שימוש במשתני הסביבה של הפרוקסי ולאחר מכן בפרוקסי המערכת. תצורה אוטומטית אינה נתמכת.
+	Uses the Windows setting unless you set one.	שימוש בהגדרת Windows אלא אם נקבעה הגדרה ייעודית.
+	Variable fonts	גופנים משתנים
+anicraft	Vector animation on a timeline you know.	אנימציה וקטורית על גבי ציר זמן מוכר.
+@msg	Verification of this Developer Build is waiting for the server’s retry deadline. Refreshing the catalog does not bypass that wait.	אימות גרסת פיתוח זו ממתין למועד הניסיון החוזר של השרת. רענון הקטלוג אינו עוקף המתנה זו.
+column	Version	גרסה
+	Version {version} is available	גרסה {version} זמינה
+	View all	הצגת הכול
+	View announcement	הצגת הודעה
+	View details	הצגת פרטים
+stencilcraft	Vinyl, stencil and laser cut studio	סטודיו לחיתוך ויניל, שבלונות ולייזר
+	Wait for the next check.	יש להמתין לבדיקה הבאה.
+	Wait until this app's current job has finished.	יש להמתין לסיום הפעולה הנוכחית של יישום זה.
+	What's Changed	מה השתנה
+	What's new in {version}	מה חדש בגרסה {version}
+	When you close the window. Open or quit it from the tray icon.	בעת סגירת החלון. ניתן לפתוח או לסגור את היישום מסמל מגש המערכת.
+	Which app uses which	איזה יישום משתמש באיזה חיבור
+	While this is on, AI apps that use MCP, such as Claude, Cursor or LM Studio, can work with every installed Craft app through one entry. While it is off, no MCP client can reach them, and the entries added here are removed.	כאשר אפשרות זו פעילה, יישומי AI התומכים ב-MCP, כגון Claude, Cursor או LM Studio, יכולים לעבוד עם כל יישום Craft מותקן דרך רשומה אחת. כאשר היא כבויה, אף לקוח MCP אינו יכול לגשת אליהם, והרשומות שנוספו כאן מוסרות.
+	Windows removes this app, then installs it again in the folder you pick. That needs a connection.	Windows מסירה יישום זה ומתקינה אותו מחדש בתיקייה שנבחרה. פעולה זו דורשת חיבור לרשת.
+	Works with	עובד עם
+	Works with app	עובד עם היישום
+	{app} developer build: {reason}	גרסת הפיתוח של {app}: {reason}
+	{count} downloads · {size}	{count} הורדות · {size}
+@plural	{count} download|{count} downloads	{count} הורדה|{count} הורדות|{count} הורדות
+	{count} extensions	{count} הרחבות
+	{count} installed	{count} מותקנים
+	{count} matching on craft.ing	{count} תוצאות תואמות ב-craft.ing
+	{count} of {total} apps	{count} מתוך {total} יישומים
+	{count} of {total} installed apps. New apps stay off until you turn them on.	{count} מתוך {total} יישומים מותקנים. יישומים חדשים נשארים כבויים עד להפעלתם ידנית.
+	{count} styles	{count} סגנונות
+	{families} across {sources}	{families} מתוך {sources}
+	{matched} of {total} fonts	{matched} מתוך {total} גופנים
+@msg	{name} was installed from the AUR ({pkg}). Update it with your AUR helper (for example: yay -S {pkg})	{name} הותקן מ-AUR ({pkg}). יש לעדכן אותו באמצעות כלי העזר של AUR (לדוגמה: yay -S {pkg})
+@msg	{name} was installed from the AUR ({pkg}). Update it with {cmd}	{name} הותקן מ-AUR ({pkg}). יש לעדכן אותו באמצעות {cmd}
+@msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with your AUR helper (for example: yay -S {pkg}) or sudo pacman -Syu	{name} הותקן ממאגר {repo} או מ-AUR ({pkg}). יש לעדכן אותו באמצעות כלי העזר של AUR (לדוגמה: yay -S {pkg}) או sudo pacman -Syu
+@msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with {cmd} or sudo pacman -Syu	{name} הותקן ממאגר {repo} או מ-AUR ({pkg}). יש לעדכן אותו באמצעות {cmd} או sudo pacman -Syu
+	{size} free	{size} פנוי
+	{size} in total	{size} בסך הכול
+	{size} of paused and unfinished downloads. They are removed after 30 days.	{size} של הורדות מושהות ושלא הושלמו. הן מוסרות לאחר 30 יום.
+	{used} used of {total}	{used} בשימוש מתוך {total}
+	↑ ↓ Move   Enter Open   Esc Close	↑ ↓ מעבר   Enter פתיחה   Esc סגירה

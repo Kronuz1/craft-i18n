@@ -499,3 +499,19 @@ because draft lists cannot contain `@id` rows. The RTF start message has no row,
 ## CADCraft: Hebrew text justification and height matching (2026-12-07)
 
 Five original clean-room Hebrew translations prepared by @nocturney with ChatGPT assistance, from the English prompts and keyword in `cadcraft@1dab966fad8ca5b47dc90700a04b37eebc254b5a`, `crates/engine/src/cmd/text_justify.rs` (lines 337, 518–528). Independent native-speaker and live RTL validation pending.
+
+
+## ArtCraft Launcher: Hebrew catalog reconciliation (2026-12-08)
+
+Reconciled 382 existing Hebrew rows from Hagai Baram (@hrb9)'s
+[craft-launcher#891](https://github.com/storytold/craft-launcher/pull/891)
+(`craft-launcher@d6e0a32d29fa48ac963b17dcaeb08dc16e48bbb0`), against the
+English keys in [craft-i18n#687](https://github.com/storytold/craft-i18n/pull/687)
+(`854c68f00e625e8248f4ccdf8b37cf17a30a0c4d`, from
+`craft-launcher@5c038b420c6e4156e93b4bd487074bb000ccd80e`).
+Original clean-room translations and contributor credit are retained verbatim;
+@nocturney with ChatGPT performed key reconciliation and structural validation,
+not new translation. All existing Hebrew catalog rows are unchanged.
+Two shared keys already proposed in #170 and #657 are deliberately excluded
+to avoid redundant app overrides. Independent review and live RTL verification
+of the imported rows in the reconciled catalog are pending.
