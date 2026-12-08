@@ -499,3 +499,7 @@ because draft lists cannot contain `@id` rows. The RTF start message has no row,
 ## CADCraft: Hebrew text justification and height matching (2026-12-07)
 
 Five original clean-room Hebrew translations prepared by @nocturney with ChatGPT assistance, from the English prompts and keyword in `cadcraft@1dab966fad8ca5b47dc90700a04b37eebc254b5a`, `crates/engine/src/cmd/text_justify.rs` (lines 337, 518–528). Independent native-speaker and live RTL validation pending.
+
+## CADCraft: Hebrew Write Block and plot style table menus (2026-12-08)
+
+Six original clean-room Hebrew translations prepared by @nocturney with ChatGPT assistance, from the official English source in `cadcraft#1778` (merged at `a974b2026f18f666dc3448e542a1121d5fc3757f`) and `cadcraft#3687` (merged at `86992cd8ef694e0d26000bd730d151c65fb1b08e`). Coverage leads: `craft-i18n#692` and `craft-i18n#693` by @icelyfire; no wording from other locales was used. Existing Hebrew wording and credits retained. Independent native-speaker review and live RTL validation pending; all six new rows are listed as Drafts.
