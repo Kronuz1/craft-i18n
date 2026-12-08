@@ -1516,3 +1516,11 @@ menu	View	תצוגה
 	Specify new height	יש לציין גובה חדש
 	Match object	התאמה לאובייקט
 	Select a text object with the height to match	יש לבחור אובייקט טקסט שגובהו ישמש להתאמה
+
+# CADCraft Write Block and plot style table menus (2026-12-08)
+	Enter pick mode	יש לציין את מצב הבחירה
+@plural	{n} object selected|{n} objects selected	{n} אובייקט נבחר|{n} אובייקטים נבחרו|{n} אובייקטים נבחרו
+@plural	{n} object|{n} objects	{n} אובייקט|{n} אובייקטים|{n} אובייקטים
+	Edit...	עריכה...
+	Create a plot style table and use it here	יצירת טבלת סגנון הדפסה ושימוש בה כאן
+	Edit this plot style table in the Plot Style Manager	עריכת טבלת סגנון הדפסה זו במנהל סגנונות ההדפסה

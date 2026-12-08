@@ -515,3 +515,7 @@ not new translation. All existing Hebrew catalog rows are unchanged.
 Two shared keys already proposed in #170 and #657 are deliberately excluded
 to avoid redundant app overrides. Independent review and live RTL verification
 of the imported rows in the reconciled catalog are pending.
+
+## CADCraft: Hebrew Write Block and plot style table menus (2026-12-08)
+
+Six original clean-room Hebrew translations prepared by @nocturney with ChatGPT assistance, from the official English source in `cadcraft#1778` (merged at `a974b2026f18f666dc3448e542a1121d5fc3757f`) and `cadcraft#3687` (merged at `86992cd8ef694e0d26000bd730d151c65fb1b08e`). Coverage leads: `craft-i18n#692` and `craft-i18n#693` by @icelyfire; no wording from other locales was used. Existing Hebrew wording and credits retained. Independent native-speaker review and live RTL validation pending; all six new rows are listed as Drafts.
