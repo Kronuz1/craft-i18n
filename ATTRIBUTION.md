@@ -519,3 +519,17 @@ of the imported rows in the reconciled catalog are pending.
 ## CADCraft: Hebrew Write Block and plot style table menus (2026-12-08)
 
 Six original clean-room Hebrew translations prepared by @nocturney with ChatGPT assistance, from the official English source in `cadcraft#1778` (merged at `a974b2026f18f666dc3448e542a1121d5fc3757f`) and `cadcraft#3687` (merged at `86992cd8ef694e0d26000bd730d151c65fb1b08e`). Coverage leads: `craft-i18n#692` and `craft-i18n#693` by @icelyfire; no wording from other locales was used. Existing Hebrew wording and credits retained. Independent native-speaker review and live RTL validation pending; all six new rows are listed as Drafts.
+
+## VectorCraft: Hebrew rows from vectorcraft#8695 (2026-12-08)
+
+5,733 rows of `locales/he/vectorcraft.tsv` come from Hagai Baram (@hrb9)'s `crates/ui-egui/src/i18n/he.tsv` in
+[vectorcraft#8695](https://github.com/storytold/vectorcraft/pull/8695)
+(`vectorcraft@153d3a790594c3c9bd80ba1a97525dfeead79b7d`), converted with the row rules of `tools/sync_app.py`
+and otherwise unchanged. They are the rows of that file whose context and source text the catalog and
+`locales/he/common.tsv` did not already have; every existing row is unchanged. AI assistance is not stated in
+vectorcraft#8695, and no native-speaker review of these rows is recorded. 5,375 of them are listed in
+`drafts/he/vectorcraft.tsv`; the other 358 are strings that other locales hold in their `common.tsv`, and a
+draft list cannot name an override of a shared string. One more row from that file, `Tracking` as
+`ריווח אותיות` (letter spacing), overrides the shared row `מעקב` for VectorCraft only, as the `he` PhotoCraft
+catalog does. The app's 56 `@msgplural` rows are not carried over, since the catalog format has no
+`@msgplural` context, and neither is one `@msg` row whose unclosed `{` can never match.
