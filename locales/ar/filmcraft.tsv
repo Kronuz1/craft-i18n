@@ -3379,11 +3379,11 @@
 	✔ matches	✔ المباريات
 	✔ same file	✔ نفس الملف
 	✖ different file	✖ ملف مختلف
-	Script	برنامج نصي
+	Script	النص السينمائي
 	No matches	لا توجد تطابقات
 	Text size	حجم النص
 	Thumbnail size	حجم الصور المصغرة
-	Color Grading	ألوان الفيديو الأساسية
+	Color Grading	التدرج اللوني
 	Video Scopes	نطاقات الفيديو
 	Audio output failed: playing without sound (check Settings ▸ Audio Hardware)	فشل إخراج الصوت: يتم التشغيل بدون صوت (تحقق من الإعدادات ▸ عتاد الصوت)
 	Audio output is not responding: playing without sound (check Settings ▸ Audio Hardware)	إخراج الصوت لا يستجيب: يتم التشغيل بدون صوت (تحقق من الإعدادات ▸ عتاد الصوت)
