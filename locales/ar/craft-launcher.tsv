@@ -8,7 +8,8 @@
 #   Lines starting with # and blank lines are ignored. A missing entry shows in English.
 #
 # Clean room: every entry was written from the plain meaning of the English text in ordinary
-# Arabic UI terms. No other product's localisation was copied.
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
 
 	A new version is available. Download it to replace this version?	يتوفر إصدار جديد. هل تريد تنزيله لاستبدال هذا الإصدار؟
 	A new version is available. Would you like to relaunch with the updated version?	يتوفر إصدار جديد. هل تريد إعادة التشغيل بالإصدار المحدّث؟
